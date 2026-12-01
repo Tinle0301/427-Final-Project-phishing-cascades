@@ -1,0 +1,44 @@
+Immunization results (SIR, tau=5, steps=60, n=1005; patient zero drawn from 824 users with out-degree > 0)
+
+== beta = 0.02 ==
+strategy          k=0     k=50
+Random          478.0    417.9
+In-degree       478.0    314.5
+Out-degree      478.0    297.2
+Betweenness     478.0    292.5
+PageRank        478.0    304.2
+-- at k=50 --
+Random       mean  417.9 ±27.7 (41.6%)  cut vs random   0.0%  P(large) 68.5%  size|large  609.5  runs 400
+In-degree    mean  314.5 ±25.1 (31.3%)  cut vs random  24.7%  P(large) 60.0%  size|large  523.2  runs 400
+Out-degree   mean  297.2 ±24.9 (29.6%)  cut vs random  28.9%  P(large) 57.8%  size|large  513.6  runs 400
+Betweenness  mean  292.5 ±25.0 (29.1%)  cut vs random  30.0%  P(large) 56.8%  size|large  514.4  runs 400
+PageRank     mean  304.2 ±25.4 (30.3%)  cut vs random  27.2%  P(large) 57.8%  size|large  525.6  runs 400
+
+== beta = 0.05 ==
+strategy          k=0     k=10     k=20     k=30     k=40     k=50     k=60     k=80    k=100
+Random          675.9    682.0    651.4    666.4    647.6    635.7    634.9    609.4    599.8
+In-degree       675.9    675.3    624.7    602.9    579.7    565.8    530.2    508.8    461.1
+Out-degree      675.9    671.9    631.9    618.2    565.7    563.9    525.6    495.1    453.9
+Betweenness     675.9    662.0    610.6    602.8    585.2    552.2    515.8    497.5    454.8
+PageRank        675.9    656.0    617.0    606.1    592.1    551.2    524.8    499.3    472.0
+-- at k=50 --
+Random       mean  635.7 ±17.3 (63.3%)  cut vs random   0.0%  P(large) 83.8%  size|large  758.4  runs 1000
+In-degree    mean  565.8 ±17.8 (56.3%)  cut vs random  11.0%  P(large) 79.5%  size|large  711.5  runs 1000
+Out-degree   mean  563.9 ±17.6 (56.1%)  cut vs random  11.3%  P(large) 79.8%  size|large  706.3  runs 1000
+Betweenness  mean  552.2 ±17.9 (54.9%)  cut vs random  13.1%  P(large) 78.4%  size|large  704.0  runs 1000
+PageRank     mean  551.2 ±18.5 (54.8%)  cut vs random  13.3%  P(large) 77.2%  size|large  713.7  runs 1000
+
+== beta = 0.1 ==
+strategy          k=0     k=50
+Random          792.3    760.0
+In-degree       792.3    711.5
+Out-degree      792.3    681.3
+Betweenness     792.3    682.4
+PageRank        792.3    705.6
+-- at k=50 --
+Random       mean  760.0 ±22.3 (75.6%)  cut vs random   0.0%  P(large) 91.8%  size|large  828.2  runs 400
+In-degree    mean  711.5 ±23.6 (70.8%)  cut vs random   6.4%  P(large) 89.8%  size|large  792.6  runs 400
+Out-degree   mean  681.3 ±26.4 (67.8%)  cut vs random  10.4%  P(large) 86.5%  size|large  787.5  runs 400
+Betweenness  mean  682.4 ±26.1 (67.9%)  cut vs random  10.2%  P(large) 86.8%  size|large  786.5  runs 400
+PageRank     mean  705.6 ±24.6 (70.2%)  cut vs random   7.1%  P(large) 88.8%  size|large  794.9  runs 400
+
