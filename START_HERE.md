@@ -23,8 +23,8 @@ in the report.
 ## 1. Set up — do this today or tomorrow
 
 ```bash
-git clone https://github.com/Tinle0301/phishing-cascades.git
-cd phishing-cascades
+git clone https://github.com/Tinle0301/427-Final-Project-phishing-cascades.git
+cd 427-Final-Project-phishing-cascades
 pip install -r requirements.txt
 bash data/download.sh          # Windows: python src\download_data.py
 python3 src/build_graph.py
@@ -51,7 +51,7 @@ Then add your GitHub username to your row in `TEAM.md`.
 | **Thu Nov 26 – Fri Nov 27** | Thanksgiving — nothing scheduled |
 | **Sun Nov 29** | Every report subsection written in the Doc |
 | **Tue Dec 1** | Full 4-page draft assembled |
-| **Thu Dec 3** | All 9 slides built |
+| **Thu Dec 3** | All 9 slides checked by their owners |
 | **Fri Dec 4** | Everyone reads the whole report; timed rehearsal |
 | **Sat Dec 5 – Sun Dec 6** | Buffer and polish |
 | **Mon Dec 7** | **SUBMIT** |
@@ -89,13 +89,13 @@ Then open a pull request into `main`.
 
 Everyone produces: **a script**, **a figure**, **a report subsection**, **one slide**.
 
-### A — Data and pipeline · Trung Le · **due Tue Nov 17** · slide 2
+### A — Data and pipeline · Trung Le · **done** · slide 4
 Own `src/build_graph.py`, keep it working for everyone. Verify counts against
 SNAP (its pages contradict each other, so we trust the file). Produce the counts
 table for the Notation section.
 **Deliver:** `data/summary.txt` + the dataset paragraph.
 
-### B — Network structure · Ryan Allen Madayag · **done** · slide 3
+### B — Network structure · Ryan Allen Madayag · **done** · slide 6
 `src/structure.py`
 - In- and out-degree distributions, log-log
 - SCC and WCC: how many, how big is the largest
@@ -109,7 +109,7 @@ Useful: `G.in_degree()`, `nx.strongly_connected_components`,
 **Deliver:** `figures/degree_distribution.png` + "path length is X vs Y random,
 clustering is Z vs W."
 
-### C — Homophily and departments · Trong Le · **done** · slide 4
+### C — Homophily and departments · Trong Le · **done** · slide 6
 `src/homophily.py`
 - What fraction of edges connect two people in the same department?
 - What would chance predict? Two ways: analytically from department sizes, and
@@ -119,7 +119,7 @@ clustering is Z vs W."
 
 **Deliver:** `figures/homophily.png` (observed vs expected) + a short table.
 
-### D — Centrality and super-spreaders · Sean Roser · **done** · slide 6
+### D — Centrality and super-spreaders · Sean Roser · **done** · slide 7
 `src/centrality.py`
 - In-degree, out-degree, betweenness, PageRank for all 1,005 nodes
 - Top 20 by each → `analysis/top_spreaders.csv`
@@ -131,7 +131,7 @@ Exact betweenness runs in seconds at 1,005 nodes — no sampling needed.
 **Deliver:** the CSV + `figures/centrality_overlap.png`.
 **Push as soon as the rankings work — Jack is blocked on you.**
 
-### E — SIR / SIS simulation · Zhihan Yao · **done** · slide 5
+### E — SIR / SIS simulation · Zhihan Yao · **done** · slides 2, 3, 7
 `src/simulate_sir.py`
 - Discrete-time SIR, directed. One infected seed. Each step an infected node
   infects each out-neighbour with probability `beta`; after `tau` steps it
@@ -142,8 +142,8 @@ Exact betweenness runs in seconds at 1,005 nodes — no sampling needed.
 **Deliver:** `figures/sir_curves.png` + the threshold.
 **Make the simulation an importable function — Jack reuses it.**
 
-### F — Interventions and results · Jack Nguyen · **due Wed Nov 25** · slide 7
-`src/immunize.py` — **our headline result**
+### F — Interventions and results · Jack Nguyen · **done** · slide 8
+`src/immunization.py` — **our headline result**
 - Immunise k users before the outbreak: they cannot be infected or spread
 - Four strategies: top degree, top betweenness, top PageRank (all from Sean),
   and random
@@ -154,7 +154,7 @@ the headline number.
 **Sean's rankings and Zhihan's simulate() are ready.** Read the note in the
 chat about outbreak sizes being bimodal before you write the sweep.
 
-### G — Literature and report assembly · Matthew Saldivar · **draft Tue Dec 1 · slides Thu Dec 3** · slide 8
+### G — Literature and report assembly · Matthew Saldivar · **draft Tue Dec 1 · slides Thu Dec 3** · slides 5, 9
 `literature/notes.md` and `report/`
 - 8+ papers, one-line takeaway each: network epidemiology (Pastor-Satorras &
   Vespignani), targeted immunization, influence maximization (Kempe, Kleinberg
