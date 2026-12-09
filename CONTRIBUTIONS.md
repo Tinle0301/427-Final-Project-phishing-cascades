@@ -14,7 +14,7 @@ look like:
 > Wrote `src/centrality.py`; computed in-degree, out-degree, exact betweenness
 > and PageRank for all nodes; produced the top-20 rankings in
 > `analysis/top_spreaders.csv`, the pairwise Spearman correlations and
-> `figures/centrality_overlap.png`; drafted Sections 3.4 and 4.4; built slide 6.
+> `figures/centrality_overlap.png`; drafted Sections 3.4 and 4.4; built slide 7.
 
 Your commits are the evidence behind your row, so commit as you work rather
 than in one lump at the end.

@@ -1,45 +1,38 @@
-# Presentation — 9 slides maximum
+# Presentation — 9 slides, in the professor's format
 
 **The deck lives in Google Slides, not in this folder.**
 
-https://docs.google.com/presentation/d/1dvFYeJrRwvTeUNq_w4yN8vO72Xe4-S_oEgdJQS-3kYg/edit?usp=sharing
+https://docs.google.com/presentation/d/1b6XLfxhM8T3lM2N5BEeeEVBAZ7SYRktT9f4o2CdTaQY/edit?usp=sharing
 
-Build your slide there. This file only records who owns which slide and what it
-has to carry.
+The old deck (`1dvFYeJr…`) is retired. Edit only the link above.
 
-Target 10–12 minutes. One idea per slide, figures over text.
+Target 10–12 minutes. One idea per slide, figures over text. Each slide's
+speaker notes are the script for that slide.
 
-| # | Slide | Carries | Owner |
+| # | Slide (professor's order) | Carries | Owner |
 |---|---|---|---|
-| 1 | Motivation | Why phishing, why a network view | shared — Zhihan opens |
-| 2 | Problem and data | The question + the dataset in one line | Trung Le |
-| 3 | The network | Degree distribution, small-world | Ryan Allen Madayag |
-| 4 | Homophily | Spread inside vs across departments | Trong Le |
-| 5 | The model | SIR on a directed email graph, parameters | Zhihan Yao |
-| 6 | Who spreads it | Centrality comparison, top spreaders | Sean Roser |
-| 7 | **Results** | The headline figure — this is the slide | Jack Nguyen |
-| 8 | Limitations | Honest about what we simulated | Matthew Saldivar |
-| 9 | Conclusion | One sentence anyone can repeat | shared |
-
-Every slide in the deck already carries the owner's name, the due date, and
-speaker notes saying what to actually say. Delete the owner chips and the yellow
-boxes before we present — they are scaffolding.
+| 1 | Title / Authors | Title, team, course | Zhihan Yao |
+| 2 | Motivation | Why phishing, why a network view | Zhihan Yao |
+| 3 | Model and Assumptions | SIR / SIS, training as immunization, what we assume | Zhihan Yao |
+| 4 | Problem Statement | The question + the dataset | Trung Le |
+| 5 | Related Work | Phishing, network epidemics, targeted immunization | Matthew Saldivar |
+| 6 | Results: the network | Small-world + homophily | Ryan Allen Madayag · Trong Le |
+| 7 | Results: spread and spreaders | Epidemic threshold + centrality overlap | Zhihan Yao · Sean Roser |
+| 8 | **Results: targeted training** | The headline figure — this is the slide | Jack Nguyen |
+| 9 | Conclusions and Future Work | The one-sentence result, limitations → next steps, ethics | Matthew Saldivar + everyone |
 
 ## Figures
 
-Each slide has a dashed box naming the figure it needs. Drag the PNG in from
-`analysis/figures/` and delete the box. Available now:
+All figures come from `analysis/figures/`:
 
 | Slide | Figure |
 |---|---|
-| 3 | `degree_distribution.png` |
-| 4 | `homophily.png` |
-| 5 | `sir_curves.png`, `sir_vs_sis.png` |
-| 6 | `centrality_overlap.png` |
-| 7 | `immunization.png` — not built yet |
+| 6 | `degree_distribution.png`, `homophily.png` |
+| 7 | `outbreak_probability.png`, `centrality_overlap.png` |
+| 8 | `immunization.png` |
 
 ## Rules
 
 - No slide is a wall of text; if it needs a paragraph, it goes in the report
 - Every figure has readable axis labels at the back of the room
-- Slides are due **Thu Dec 3**; rehearsal is **Fri Dec 4**, timed
+- Every owner checks their slide and speaker notes by **Thu Dec 3**; rehearsal is **Fri Dec 4**, timed

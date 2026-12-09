@@ -19,7 +19,7 @@ the part of the report that comes out of their own work.
 | **Thu Nov 26 – Fri Nov 27** | Thanksgiving. Nothing scheduled. |
 | **Sun Nov 29** | Every report subsection written in the Doc. F if it slipped. |
 | **Tue Dec 1** | G has the full 4-page draft assembled. |
-| **Thu Dec 3** | All 9 slides built. |
+| **Thu Dec 3** | All 9 slides checked by their owners. |
 | **Fri Dec 4** | Everyone reads the whole report. Timed rehearsal. |
 | **Sat Dec 5 – Sun Dec 6** | Buffer and polish. |
 | **Mon Dec 7** | **Submit.** |
@@ -31,7 +31,7 @@ the part of the report that comes out of their own work.
 | **Wed Nov 25** | F done; every branch merged into `main` | G cannot assemble |
 | **Sun Nov 29** | All 11 report subsections written | G cannot assemble |
 | **Tue Dec 1** | 4-page draft exists | everyone — no draft, nothing to rehearse |
-| **Thu Dec 3** | 9 slides built | — |
+| **Thu Dec 3** | 9 slides checked | — |
 | **Fri Dec 4** | Rehearsal done, timed | — |
 | **Mon Dec 7** | Report + slides + contribution doc submitted | — |
 
